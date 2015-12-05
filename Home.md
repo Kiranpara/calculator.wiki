@@ -1,5 +1,5 @@
-package calc; import static calc.Calc.addButton; import java.awt.Font; import javax.swing.; import java.awt.event.; public class Calc extends JFrame implements ActionListener { private JPanel panel; static JButton equalsButton,addButton,SubButton,multiButton,divButton,clearButton,plusMinusButton,decimalButton; static JButton zeroButton,oneButton,twoButton,threeButton,fourButton,fiveButton,sixButton,sevenButton,eightButton,nineButton; static JTextField ansField; static double num1,num2,ans; static double plusMinus; static int addClick = 0, subClick = 0, multiClick = 0, divClick = 0; static int clearField;
 
+## Calculator:
 public Calc(){ setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); setTitle("Calculator"); setResizable(false); setSize(230,370); setLocationRelativeTo(null);
 
    panel = new JPanel();
@@ -114,7 +114,7 @@ panel.add(sevenButton); panel.add(eightButton); panel.add(nineButton); panel.add
 
 public void actionPerformed(ActionEvent e) {
    if(e.getSource() ==zeroButton){
-       if(ansField.getText().length() < 16){
+       if(ansField.getText().length() < 16){# ## 
            if(clearField == 1){
                ansField.setText("0");
                clearField = 0;
